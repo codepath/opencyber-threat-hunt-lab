@@ -44,6 +44,10 @@ docker run --rm -it -p 8000:8000 -v threat-hunt-data:/opt/splunk/var -v threat-h
 
 > **Note:** The named volumes save your work between sessions. `threat-hunt-data` holds the data you upload. `threat-hunt-users` and `threat-hunt-search` hold your saved searches, reports, and dashboards. Your work is safe if you stop the container and start it again with this same command.
 
+## Acknowledgments
+
+OpenCyber Labs were made possible with support from Okta For Good Fund, a fund of Tides Foundation.
+
 ## License
 
 The code in this repo (Dockerfile, Makefile, scripts, configuration) is licensed under the **Apache License 2.0**, see [LICENSE](./LICENSE). The lab instructions and other teaching material are licensed under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**, see [LICENSE-CONTENT](./LICENSE-CONTENT).
